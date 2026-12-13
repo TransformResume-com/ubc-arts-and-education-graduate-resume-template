@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/ubc-arts-and-education-graduate-resume-template?ref=github)
 
-![UBC Arts and Education Graduate Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c33-e400-7413-9ac1-82ae5ff3344e/1797146937741.webp)
+![UBC Arts and Education Graduate Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a26c33-e400-7413-9ac1-82ae5ff3344e/1797154136421.webp)
 
 [Download the sample PDF](ubc-arts-and-education-graduate-resume-template.pdf)
 
