@@ -10,6 +10,14 @@
 
 A two-page resume for graduate students and recent graduates in arts, humanities and education. Starts with a short profile, then education, relevant experience with bullet points, major awards and public lectures. Suits academic, museum, teaching and community roles.
 
+## Who this is for
+
+Students and graduates of UBC Arts and Education Graduate (UBC) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UBC Arts and Education Graduate resume template, UBC Arts and Education Graduate resume, UBC Arts and Education Graduate CV, UBC resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
